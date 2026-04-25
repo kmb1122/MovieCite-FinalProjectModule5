@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/2d9d17d61c.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="index.css">
+    <script src="style.js"></script>
+    <title>Movie Search</title>
+</head>
+<body>
+    <section id="landing">
+        <img src="/assets/undraw_movie-night_pkvp.svg" class="landing__img">
+        <div class="landing__container">
+            <nav>
+                <div class="row">
+                    <div class="nav__container">
+                        <div class="nav__logo">
+                            <h2 class="logo__title">Movie Search</h2>
+                            <i class="fa-solid fa-clapperboard"></i>
+                        </div>
+                        <ul class="nav__links">
+                            <li><a href="index.html" class="nav__link click">Home</a></li>
+                            <li><a href="" class="nav__link" click>Find A Movie</a></li>
+                            <li><a href="" class="nav__link" click>Contact</a></li>
+                        </ul>
+                        <button class="btn__menu btn__menu--close" onclick="openMenu()">
+                            <i class="fas fa-bars"></i>
+                        </button> 
+                        <div class="menu__backdrop">
+                            <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+                                <i class="fas fa-times"></i>
+                            </button>
+                            <ul class="menu__links">
+                                <li><a href="index.html" class="menu__link click">Home</a></li>
+                                <li><a href="" class="menu__link" click>Find A Movie</a></li>
+                                <li><a href="" class="menu__link" click>Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <header>
+                <div class="row">
+                    <div class="header__container">
+                        <h1 class="header__title">Find A Movie</h1>
+                        <div class="header__wrapper">
+                            <input type="text" placeholder="Title/Keyword" id="keywords">
+                            <button class="input__btn click" onclick="search()">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+        </div>
+    </section>
+    <section class="home__page">
+        <div class="container">
+            <div class="row">
+                <figure class="home__img">
+                    <img src="/assets/undraw_horror-movie_9020.svg">
+                </figure>
+                <div class="header__container">
+                    <h1 class="header__title">Find A Movie</h1>
+                    <div class="header__wrapper">
+                        <input type="text" placeholder="Title/Keyword" id="keywords">
+                        <button class="input__btn click" onclick="search()">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="loading__page">
+        <div class="loading__bar"></div>
+        <i class="fa-solid fa-spinner"></i>
+    </section>
+    <section class="movies__page">
+        <div class="container">
+            <div class="row">
+                <div class="movie-list">    
+                    <div class="movie">
+                        <div class="movie-card">
+                            <div class="movie-card__container">
+                                <img src="Poster">
+                                <h3 class="movie__title">Title</h3>
+                                <p>Year</p>
+                                <p>imdbID</p>
+                                <p>Type</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
