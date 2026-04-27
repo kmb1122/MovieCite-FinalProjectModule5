@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://kit.fontawesome.com/2d9d17d61c.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="index.css">
-    <script src="style.js"></script>
+    <script src="style.js" defer></script>
     <title>Movie Search</title>
 </head>
 <body>
@@ -58,17 +58,10 @@
     <section class="home__page">
         <div class="container">
             <div class="row">
-                <figure class="home__img">
-                    <img src="/assets/undraw_horror-movie_9020.svg">
-                </figure>
-                <div class="header__container">
-                    <h1 class="header__title">Find A Movie</h1>
-                    <div class="header__wrapper">
-                        <input type="text" placeholder="Title/Keyword" id="keywords">
-                        <button class="input__btn click" onclick="search()">
-                            <i class="fa-solid fa-magnifying-glass"></i>
-                        </button>
-                    </div>
+                <div class="home__wrapper">
+                    <figure class="home__img">
+                        <img class="couch__img" src="/assets/undraw_horror-movie_9020.png">
+                    </figure>
                 </div>
             </div>
         </div>
@@ -80,21 +73,33 @@
     <section class="movies__page">
         <div class="container">
             <div class="row">
+                <select id="filter" onchange="filterMovies()">
+                    <option value="Sort" disabled selected>SORT</option>
+                    <option value="Title">Title</option>
+                    <option value="Year">Year</option>
+                    <option value="Type">Type</option>
+                </select>
                 <div class="movie-list">    
-                    <div class="movie">
-                        <div class="movie-card">
-                            <div class="movie-card__container">
-                                <img src="Poster">
-                                <h3 class="movie__title">Title</h3>
-                                <p>Year</p>
-                                <p>imdbID</p>
-                                <p>Type</p>
-                            </div>
-                        </div>
-                    </div>
+                    
                 </div>
             </div>
         </div>
     </section>
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="footer__wrapper">
+                    <ul class="footer__links">
+                        <li><a href="index.html" class="footer__link click">Home</a></li>
+                        <li><a href="" class="footer__link" click>Find A Movie</a></li>
+                        <li><a href="" class="footer__link" click>Contact</a></li>
+                    </ul>
+                    <div class="footer__copyright">
+                        Copyright © 2026
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
